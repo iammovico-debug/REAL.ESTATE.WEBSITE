@@ -1,0 +1,826 @@
+/* =========================
+   HAVEN LUXURY UI SYSTEM
+   Ultra Modern + 3D + Animated
+========================= */
+
+:root {
+  --bg: #070b14;
+  --bg-soft: #0d1320;
+  --card: rgba(255, 255, 255, 0.06);
+  --gold: #d6b36a;
+  --gold-light: #f5deb3;
+  --text: #f5f7fb;
+  --muted: #9fa8bc;
+  --line: rgba(255, 255, 255, 0.08);
+
+  --blur: blur(18px);
+
+  --shadow-xl:
+    0 20px 60px rgba(0, 0, 0, 0.45), 0 10px 30px rgba(214, 179, 106, 0.08);
+
+  --radius-lg: 28px;
+  --radius-md: 18px;
+
+  --transition: 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(214, 179, 106, 0.1),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(65, 105, 225, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #05070d, #0b1220, #070b14);
+
+  color: var(--text);
+  overflow-x: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+/* =========================
+   ANIMATED BACKGROUND
+========================= */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.18;
+  animation: grain 8s linear infinite;
+  pointer-events: none;
+  z-index: -3;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 900px;
+  height: 900px;
+  background: radial-gradient(
+    circle,
+    rgba(214, 179, 106, 0.12),
+    transparent 70%
+  );
+  top: -300px;
+  right: -200px;
+  filter: blur(40px);
+  animation: floatGlow 10s ease-in-out infinite alternate;
+  z-index: -2;
+}
+
+@keyframes grain {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(10px, -10px);
+  }
+  50% {
+    transform: translate(-10px, 10px);
+  }
+  75% {
+    transform: translate(5px, -5px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes floatGlow {
+  from {
+    transform: translateY(0) scale(1);
+  }
+  to {
+    transform: translateY(80px) scale(1.2);
+  }
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+  width: min(1180px, 92%);
+  margin: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  backdrop-filter: blur(16px);
+  background: rgba(7, 11, 20, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.site-header .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 3%;
+}
+
+.logo {
+  text-decoration: none;
+  color: white;
+}
+
+.logo-mark {
+  font-size: 1.6rem;
+  letter-spacing: 4px;
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+  background: linear-gradient(to right, #fff, #d6b36a);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   NAV
+========================= */
+
+.nav-desktop {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-desktop a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: 0.92rem;
+  position: relative;
+  transition: var(--transition);
+}
+
+.nav-desktop a:hover {
+  color: #fff;
+}
+
+.nav-desktop a::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background: var(--gold);
+  transition: var(--transition);
+}
+
+.nav-desktop a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -4;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.08);
+  animation: heroZoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1.18);
+  }
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+    linear-gradient(to right, rgba(5, 7, 13, 0.95), rgba(5, 7, 13, 0.25));
+  z-index: -3;
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.hero-title {
+  font-size: clamp(4rem, 10vw, 8rem);
+  line-height: 0.9;
+  margin: 0.5rem 0 1rem;
+  font-family: "Playfair Display", serif;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(to bottom, #fff, #f3e0b6, #b8893f);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-taglines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.hero-taglines span {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  backdrop-filter: blur(10px);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.btn-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.btn-primary {
+  padding: 1rem 1.6rem;
+  background: linear-gradient(135deg, #d6b36a, #9d6f2f);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(214, 179, 106, 0.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 18px 40px rgba(214, 179, 106, 0.35);
+}
+
+.btn-ghost {
+  padding: 1rem 1.6rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-4px);
+}
+
+/* =========================
+   GLASS EFFECT
+========================= */
+
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+}
+
+.glass-subtle {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  border-radius: var(--radius-md);
+}
+
+/* =========================
+   3D HERO CARD
+========================= */
+
+.hero-side-card {
+  padding: 2rem;
+  transform-style: preserve-3d;
+  animation: cardFloat 5s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+  0% {
+    transform: translateY(0px) rotateY(-4deg);
+  }
+  50% {
+    transform: translateY(-12px) rotateY(4deg);
+  }
+  100% {
+    transform: translateY(0px) rotateY(-4deg);
+  }
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+  padding: 7rem 0;
+  position: relative;
+}
+
+.section-title {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  margin: 0.5rem 0 1rem;
+  font-family: "Playfair Display", serif;
+}
+
+.section-kicker {
+  color: var(--gold);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+/* =========================
+   PROPERTY CARDS
+========================= */
+
+.card-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.cols-3 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.property-card {
+  overflow: hidden;
+  transition: var(--transition);
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.property-card:hover {
+  transform: perspective(1200px) rotateX(6deg) rotateY(-6deg) translateY(-10px);
+}
+
+.property-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: 1.2s ease;
+}
+
+.property-card:hover img {
+  transform: scale(1.12);
+}
+
+.property-card .meta {
+  padding: 1.4rem;
+}
+
+.price {
+  margin-top: 0.5rem;
+  color: var(--gold-light);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* =========================
+   SCROLL CARDS
+========================= */
+
+.h-scroll {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 340px;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.h-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.h-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+
+/* =========================
+   MENU / SHOWCASE CARDS
+========================= */
+
+.menu-card {
+  padding: 2rem;
+  transition: var(--transition);
+}
+
+.menu-card:hover {
+  transform: translateY(-8px) rotateX(5deg);
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+
+.review-card {
+  padding: 2rem;
+  line-height: 1.8;
+}
+
+.stars-row {
+  color: #ffcc66;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #dfe6f5;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  padding: 1rem;
+  border-radius: 14px;
+  outline: none;
+  transition: var(--transition);
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: rgba(214, 179, 106, 0.55);
+  box-shadow: 0 0 0 4px rgba(214, 179, 106, 0.1);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+  padding: 4rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.site-footer a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+
+/* =========================
+   FLOATING BUTTONS
+========================= */
+
+.fab-wa,
+.fab-apex {
+  position: fixed;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  z-index: 999;
+  backdrop-filter: blur(12px);
+  transition: var(--transition);
+}
+
+.fab-wa {
+  right: 24px;
+  bottom: 24px;
+  background: #25d366;
+}
+
+.fab-apex {
+  right: 24px;
+  bottom: 100px;
+  background: linear-gradient(135deg, #d6b36a, #9d6f2f);
+}
+
+.fab-wa:hover,
+.fab-apex:hover {
+  transform: translateY(-6px) scale(1.08);
+}
+
+.fab-wa svg,
+.fab-apex svg {
+  width: 26px;
+  fill: white;
+}
+
+/* =========================
+   REVEAL ANIMATIONS
+========================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: revealUp 1s forwards;
+}
+
+@keyframes revealUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 980px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-desktop {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .section {
+    padding: 5rem 0;
+  }
+}
+
+.font-display {
+  margin-left: 2em;
+}
+
+#primary-el {
+  margin-left: 70em;
+}
+
+#reserve-el {
+  margin-top: 2em;
+}
+
+/* .mt-2 {
+  background: red;
+  color: #05070d;
+}
+
+.menu-card {
+  background: url("");
+} */
+
+/* ============================= */
+/* LUXURY NEIGHBORHOODS SECTION */
+/* ============================= */
+
+.neighborhoods-section{
+  position: relative;
+  overflow: hidden;
+}
+
+.neighborhood-subtitle{
+  max-width: 750px;
+  color: rgba(255,255,255,0.72);
+  line-height: 1.8;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  font-size: 1.05rem;
+}
+
+.neighborhood-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 30px;
+}
+
+.neighborhood-card{
+  position: relative;
+  height: 500px;
+  border-radius: 30px;
+  overflow: hidden;
+  cursor: pointer;
+
+  background: #111;
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.45),
+    0 0 0 1px rgba(255,255,255,0.06);
+
+  transition: 0.6s ease;
+}
+
+.neighborhood-card:hover{
+  transform: translateY(-12px) scale(1.02);
+}
+
+.neighborhood-card img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+  transition: 0.8s ease;
+}
+
+.neighborhood-card:hover img{
+  transform: scale(1.1);
+}
+
+.neighborhood-overlay{
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: 35px;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0,0,0,0.92) 5%,
+      rgba(0,0,0,0.45) 45%,
+      rgba(0,0,0,0.08) 100%
+    );
+}
+
+.neighborhood-overlay h3{
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #fff;
+
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+
+.neighborhood-overlay p{
+  color: rgba(255,255,255,0.82);
+  line-height: 1.8;
+  font-size: 0.98rem;
+  max-width: 90%;
+}
+
+/* GOLD GLOW EFFECT */
+
+.neighborhood-card::before{
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  border-radius: 30px;
+
+  padding: 1px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,215,0,0.5),
+      transparent,
+      rgba(255,215,0,0.25)
+    );
+
+  --webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+/* LUXURY HOVER LIGHT */
+
+.neighborhood-card::after{
+  content: "";
+
+  position: absolute;
+
+  top: -100%;
+  left: -100%;
+
+  width: 220%;
+  height: 220%;
+
+  background:
+    linear-gradient(
+      120deg,
+      transparent 20%,
+      rgba(255,255,255,0.15) 50%,
+      transparent 80%
+    );
+
+  transform: rotate(25deg);
+
+  transition: 1s ease;
+}
+
+.neighborhood-card:hover::after{
+  top: 100%;
+  left: 100%;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+  .neighborhood-card{
+    height: 420px;
+  }
+
+  .neighborhood-overlay h3{
+    font-size: 1.6rem;
+  }
+
+  .neighborhood-overlay{
+    padding: 25px;
+  }
+
+}

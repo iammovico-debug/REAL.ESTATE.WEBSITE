@@ -1,0 +1,23 @@
+HAVEN/
+│
+├── index.html
+├── dashboard.html
+├── admin.html
+│
+├── css/
+│   └── styles.css
+│
+├── js/
+│   ├── script.js
+│   ├── firebase.js
+│   ├── firebase-init.js
+│   ├── auth-service.js
+│   ├── data-service.js
+│   ├── email-service.js
+│   ├── luxury-3d.js
+│   ├── admin-app.js
+│   └── apex-app.js
+│
+├── images/
+│
+└── assets/

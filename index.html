@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="HAVEN Luxury Real Estate — extraordinary homes, private estates, and a curated lifestyle concierge across the world's finest addresses."
+    />
+    <title>HAVEN — Luxury Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body id="top">
+    <a class="sr-only" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="inner">
+        <a href="#top" class="logo">
+          <span class="logo-mark">HAVEN</span>
+
+        </a>
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="#top">Home</a>
+          <a href="#properties">Properties</a>
+          <a href="#neighborhoods">Neighborhoods</a>
+          <a href="#about">About</a>
+          <a href="bookview.html">Showcase</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#lifestyle">Lifestyle</a>
+          <a href="apex-food.html" target="_blank">Apex Dining</a>
+          <a href="https://wa.me/2347077625513" target="_blank">Contact</a>
+          <a href="dashboard.html" target="_blank">Dashboard</a>
+        </nav>
+        <div class="header-actions">
+        <a href="admin.html" target="_blank">
+            <button type="button" class="icon-btn" id="btn-dashboard" title="Member lounge" aria-label="Open member lounge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="8" r="3.5" />
+              <path d="M5 20c1.5-3 4-4.5 7-4.5s5.5 1.5 7 4.5" /> 
+            </svg>
+           
+        </a>
+          </button>
+          <a href="login.html" target="_blank">
+            <button type="button" class="btn btn-primary" id="btn-header-auth" style="padding: 0.55rem 1rem; font-size: 0.72rem">
+            LOGIN
+          </button>
+          </a>
+          <a href="login.html" target="_blank">
+            <button type="button" class="btn btn-primary" id="btn-header-auth" style="padding: 0.55rem 1rem; font-size: 0.72rem">
+            Register
+          </button>
+          </a>
+          <div class="burger-wrap">
+            <button type="button" class="icon-btn burger" id="btn-burger" aria-label="Open menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="#top">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#neighborhoods">Neighborhoods</a>
+      <a href="#about">About</a>
+      <a href="bookview.html" target="_blank">Showcase</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#lifestyle">Lifestyle</a>
+      <a href="apex-food.html" target="_blank">Apex Food</a>
+      <a href="#contact">Contact</a>
+      <a href="dashboard.html" target="_blank">Member Lounge</a>
+        <a href="admin.html" target="_blank">Admin</a>
+    </nav>
+
+    <main id="main">
+      <section class="hero" aria-label="Welcome">
+        <div class="hero-bg">
+          <img
+            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=80"
+            alt="Architectural luxury residence at dusk"
+            loading="eager"
+            width="2000"
+            height="1333"/>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        <div id="haven-webgl" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="hero-grid">
+            <div>
+              <p class="section-kicker reveal">Private Global Realty</p>
+              <h1 class="hero-title font-display text-gold-gradient reveal">HAVEN</h1>
+              <div class="hero-taglines text-muted">
+                <span>Where Luxury Finds Home</span>
+                <span>Find Your Perfect Sanctuary</span>
+                <span>Extraordinary Homes for Extraordinary Lives</span>
+                <span>Curating the World’s Finest Properties</span>
+              </div>
+              <div class="btn-row reveal">
+                <button type="button" class="btn btn-primary" data-open-booking>Schedule Private Tour</button>
+                <a class="btn btn-ghost" href="#properties">Explore Properties</a>
+                <button type="button" class="btn btn-ghost" data-open-auth data-mode="register">Join HAVEN</button>
+              </div>
+              <p class="mt-1 reveal">
+                <span class="trust-badge">✶ Forbes-Level Service</span>
+                <span class="trust-badge" style="margin-left: 0.5rem">Trusted Worldwide</span>
+              </p>
+            </div>
+            <div class="glass hero-side-card reveal" data-tilt>
+              <h3 class="font-display" style="margin: 0 0 0.5rem; font-size: 1.35rem">Curated for HNW Clients</h3>
+              <p class="text-muted" style="margin: 0">
+                From waterfront estates to sky-penthouse living, HAVEN orchestrates discreet acquisitions, private
+                previews, and white-glove relocation.
+              </p>
+              <div class="stat">
+                <span>Avg. closing concierge</span>
+                <span class="text-gold-gradient font-display">14 days</span>
+              </div>
+              <div class="stat">
+                <span>Portfolio value under care</span>
+                <span class="text-gold-gradient font-display">$4.2B+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="properties">
+        <div class="container">
+          <p class="section-kicker reveal">Featured</p>
+          <h2 class="section-title font-display reveal">Signature Residences</h2>
+          <p class="text-muted reveal" style="max-width: 640px">
+            Immersive glass architecture, warm European tones, and cinematic light — each listing is presented as a
+            private invitation, not an advertisement.
+          </p>
+          <div class="card-grid cols-3 mt-2">
+            <article class="glass property-card reveal" data-property="villa-aurum" data-title="Villa Aurum, Amalfi">
+              <img
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80"
+                alt="Mediterranean cliffside villa"
+                loading="lazy"
+                width="1200"
+                height="800"
+              />
+              <div class="meta">
+                <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Villa Aurum</h3>
+                <p class="text-muted" style="margin: 0.25rem 0">Amalfi Coast, Italy</p>
+                <p class="price">€28.5M</p>
+              </div>
+            </article>
+            <article class="glass property-card reveal" data-property="penthouse-onyx" data-title="Penthouse Onyx, NYC">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+                alt="Modern penthouse living room"
+                loading="lazy"
+                width="1200"
+                height="800"
+              />
+              <div class="meta">
+                <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Penthouse Onyx</h3>
+                <p class="text-muted" style="margin: 0.25rem 0">Manhattan Skyline</p>
+                <p class="price">$42M</p>
+              </div>
+            </article>
+            <article class="glass property-card reveal" data-property="estate-noir" data-title="Estate Noir, Côte d'Azur">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+                alt="French riviera estate pool"
+                loading="lazy"
+                width="1200"
+                height="800"
+              />
+              <div class="meta">
+                <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Estate Noir</h3>
+                <p class="text-muted" style="margin: 0.25rem 0">Côte d'Azur</p>
+                <p class="price">€36M</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" style="background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.02))">
+        <div class="container contact-split">
+          <div class="reveal">
+            <p class="section-kicker">Luxury Living</p>
+            <h2 class="section-title font-display">Beyond bricks — a private world</h2>
+            <p class="text-muted">
+              HAVEN is inspired by the quiet confidence of Sotheby’s-caliber brokerages: restrained palettes, tactile
+              materials, and human warmth. We choreograph every touchpoint — legal, design, travel, and lifestyle — so
+              your residence feels like a sanctuary the moment you arrive.
+            </p>
+            <p class="text-muted">
+              Our advisory circle spans architecture, art procurement, vineyard investments, and discreet security
+              design. You are not buying square footage; you are entering a curated life.
+            </p>
+          </div>
+          <div class="glass glass-subtle reveal" style="padding: 1.75rem" data-tilt>
+            <h3 class="font-display" style="margin-top: 0">Concierge pillars</h3>
+            <ul class="text-muted" style="padding-left: 1.1rem; margin: 0">
+              <li>Off-market previews &amp; NDAs</li>
+              <li>Private aviation &amp; yacht introductions</li>
+              <li>Interior ateliers &amp; smart-home orchestration</li>
+              <li>Philanthropy &amp; family office alignment</li>
+            </ul>
+            <button type="button" id="reserve-el" class="btn btn-primary mt-2" data-open-booking>Reserve a property stay</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section neighborhoods-section" id="neighborhoods">
+
+  <div class="container">
+
+    <p class="section-kicker reveal">Neighborhoods</p>
+
+    <h2 class="section-title font-display reveal">
+      Destinations with soul
+    </h2>
+
+    <p class="neighborhood-subtitle reveal">
+      Explore the world’s most prestigious luxury communities,
+      designed for elegance, exclusivity, and unforgettable living.
+    </p>
+
+    <div class="neighborhood-grid">
+
+      <!-- CARD 1 -->
+      <div class="neighborhood-card reveal">
+
+        <img
+          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
+          alt="Luxury mountain neighborhood"
+        />
+
+        <div class="neighborhood-overlay">
+          <h3>Lakeside Alps</h3>
+          <p>
+            Private chalets surrounded by breathtaking mountain views
+            and luxury ski experiences.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="neighborhood-card reveal">
+
+        <img
+          src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80"
+          alt="Luxury Paris apartment"
+        />
+
+        <div class="neighborhood-overlay">
+          <h3>Paris Rive Droite</h3>
+          <p>
+            Elegant Parisian architecture blended with modern luxury
+            and fine art culture.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="neighborhood-card reveal">
+
+        <img
+          src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80"
+          alt="Dubai luxury marina"
+        />
+
+        <div class="neighborhood-overlay">
+          <h3>Dubai Marina</h3>
+          <p>
+            Skyline penthouses, private yacht docks,
+            and world-class waterfront living.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="neighborhood-card reveal">
+
+        <img
+          src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80"
+          alt="Luxury Lisbon home"
+        />
+
+        <div class="neighborhood-overlay">
+          <h3>Lisbon Heritage</h3>
+          <p>
+            Timeless European charm with golden sunsets
+            and sophisticated coastal elegance.
+          </p>
+        </div>
+
+      </div>
+
+
+            <!-- CARD 5 -->
+      <div class="neighborhood-card reveal">
+
+        <img
+          src="drive-download-20260514T145245Z-3-001/548313323409053071.jpeg"
+          alt="Luxury Lisbon home"
+        />
+
+        <div class="neighborhood-overlay">
+        <h3>New York Heights</h3>
+<p>
+Iconic skyline living with glass towers, private penthouses,
+and the pulse of a global luxury capital.
+</p>
+        </div>
+
+      </div>
+
+            <!-- CARD 6 -->
+      <div class="neighborhood-card reveal">
+
+        <img
+          src="drive-download-20260514T145245Z-3-001/827255025338010575.jpeg"
+          alt="Luxury Lisbon home"
+        />
+
+        <div class="neighborhood-overlay">
+          <h3>Monaco Bay</h3>
+<p>
+A world of superyachts, golden nightlife, and refined Mediterranean luxury
+where exclusivity defines every view.
+</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+      <section class="section" id="showcase">
+        <div class="container">
+          <p class="section-kicker reveal">Showcase</p>
+          <h2 class="section-title font-display reveal">Architectural poetry</h2>
+          <div class="h-scroll mt-2">
+            <article class="glass menu-card reveal" data-tilt>
+              <h4 class="font-display">Waterfront glass pavilion</h4>
+              <p class="item-price">360° horizon lounge</p>
+              <p class="text-muted" style="margin: 0.5rem 0 0">Infinity edge pools, oak atrium, hidden wine gallery.</p>
+            </article>
+            <article class="glass menu-card reveal" data-tilt>
+              <h4 class="font-display">Heritage restoration</h4>
+              <p class="item-price">UNESCO-adjacent</p>
+              <p class="text-muted" style="margin: 0.5rem 0 0">Artisan plaster, bronze casements, modern climate veil.</p>
+            </article>
+            <article class="glass menu-card reveal" data-tilt>
+              <h4 class="font-display">Urban sky residence</h4>
+              <p class="item-price">Biophilic terraces</p>
+              <p class="text-muted" style="margin: 0.5rem 0 0">Double-height salon, private gallery walls, midnight bar.</p>
+            </article>
+            <article class="glass menu-card reveal" data-tilt>
+              <h4 class="font-display">Vineyard estate</h4>
+              <p class="item-price">Terroir living</p>
+              <p class="text-muted" style="margin: 0.5rem 0 0">Chef gardens, stone cellars, sunset tasting decks.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="flex-between reveal">
+            <div>
+              <p class="section-kicker">Testimonials</p>
+              <h2 class="section-title font-display">Trusted by discerning owners</h2>
+            </div>
+            <div class="glass glass-subtle" style="padding: 0.85rem 1.25rem; margin-bottom: 2em; text-align: right">
+              <div class="stars-row star-pop" aria-label="Rating 3.9 of 5">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+              </div>
+              <p style="margin: 0.35rem; font-size: 0.9rem"><strong>3.9</strong> / 5 · <span class="text-muted">500+ reviews</span></p>
+            </div>
+          </div>
+          <div class="h-scroll mt-2" id="haven-reviews-host">
+            <article class="glass review-card reveal">
+              <div class="stars-row">★★★★☆</div>
+              <p>“Discreet, fast, and emotionally intelligent — HAVEN understood our family before we did.”</p>
+              <span class="badge-verified">✶ Verified Guest</span>
+            </article>
+            <article class="glass review-card reveal">
+              <div class="stars-row">★★★★★</div>
+              <p>“They choreographed a cross-border closing with the calm of a luxury hotel GM.”</p>
+              <span class="badge-verified">✶ Verified Guest</span>
+            </article>
+            <article class="glass review-card reveal">
+              <div class="stars-row">★★★★☆</div>
+              <p>“The off-market portfolio was extraordinary — no noise, only signal.”</p>
+              <span class="badge-verified">✶ Verified Guest</span>
+            </article>
+          </div>
+          <div class="glass glass-subtle mt-2 reveal" id="haven-review-form-wrap" hidden>
+            <h3 class="font-display" style="margin-top: 0">Share your HAVEN story</h3>
+            <form id="form-haven-review">
+              <div class="field">
+                <label for="hrating">Rating</label>
+                <select id="hrating" name="rating" required>
+                  <option value="5">5</option>
+                  <option value="4">4</option>
+                  <option value="3">3</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="htext">Review</label>
+                <textarea id="htext" name="text" rows="3" required placeholder="Your experience…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit review</button>
+            </form>
+          </div>
+          <p class="text-muted mt-1 reveal" id="haven-review-login-hint">Sign in to submit a verified review.</p>
+        </div>
+      </section>
+
+      <section class="section" id="lifestyle">
+        <div class="container">
+          <p class="section-kicker reveal">Luxury Lifestyle</p>
+          <h2 class="section-title font-display reveal">A concierge universe</h2>
+          <p class="text-muted reveal" style="max-width: 720px">
+            When you reserve a HAVEN property, unlock complimentary lifestyle orchestration — including a hosted evening
+            at <strong>Apex Food</strong>, our Michelin-inspired dining atelier.
+          </p>
+          <div class="lifestyle-grid mt-2">
+            <div class="glass lifestyle-tile reveal" style="padding: 1em; margin-top: 10px;">
+      <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Restaurants</h3>
+              <p class="text-muted" style="margin: 0.35rem 0 0">Chef tables, cellar unveilings, truffle seasons.</p>
+            </div>
+            <div class="glass lifestyle-tile reveal" style="padding: 1em; margin-top: 10px;">
+              <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Spas &amp; thermal</h3>
+              <p class="text-muted" style="margin: 0.35rem 0 0">Private hammam rituals &amp; alpine recovery.</p>
+            </div>
+            <div class="glass lifestyle-tile reveal" style="padding: 1em; margin-top: 10px;">
+              <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Private chefs</h3>
+              <p class="text-muted" style="margin: 0.35rem 0 0">Resident gastronomy, wine pairings, villa galas.</p>
+            </div>
+            <div class="glass lifestyle-tile reveal" style="padding: 1em; margin-top: 10px;">
+              <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Luxury gyms</h3>
+              <p class="text-muted" style="margin: 0.35rem 0 0">Boutique performance labs &amp; recovery tech.</p>
+            </div>
+            <div class="glass lifestyle-tile reveal" style="padding: 1em; margin-top: 10px;">
+              <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Yacht charters</h3>
+              <p class="text-muted" style="margin: 0.35rem 0 0">Mediterranean arcs, fjord silence, crewed serenity.</p>
+            </div>
+            <div class="glass lifestyle-tile reveal" style="padding: 1em; margin-top: 10px;">
+              <h3 class="font-display" style="margin: 0; font-size: 1.2rem">Concierge</h3>
+              <p class="text-muted" style="margin: 0.35rem 0 0">24/7 travel, security, art logistics, philanthropy.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section apex-bridge" id="apex-bridge">
+        <div class="container">
+          <div class="glass reveal" style="padding: clamp(1.75rem, 4vw, 3rem); position: relative; z-index: 1">
+            <div class="contact-split" style="align-items: center">
+              <div>
+                <p class="section-kicker">Culinary Atelier</p>
+                <h2 class="section-title font-display text-gold-gradient">Apex Food</h2>
+                <p class="text-muted">
+                  French and New American dining reimagined in a luminous, modern New York spirit — garden courtyards,
+                  champagne glow, and tasting artistry.
+                </p>
+                <div class="btn-row mt-1">
+                  <a class="btn btn-primary" href="apex-food.html">Enter Apex Food</a>
+                  <button type="button" class="btn btn-ghost" data-require-auth data-apex-reserve>Reserve dining</button>
+                </div>
+                <p class="text-muted mt-1" style="font-size: 0.85rem">
+                  Property guests: <em>complimentary tasting orchestration</em> on select HAVEN reservations.
+                </p>
+              </div>
+              <div class="glass-subtle" style="padding: 0; overflow: hidden; border-radius: var(--radius-lg)" data-tilt>
+                <img
+                  src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80"
+                  alt="Fine dining plating"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                  style="width: 100%; height: min(360px, 50vh); object-fit: cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-split">
+          <div class="reveal">
+            <p class="section-kicker">Contact</p>
+            <h2 class="section-title font-display">Private advisory</h2>
+            <p class="text-muted">Mayfair · Manhattan · Dubai · Digital introductions worldwide.</p>
+            <p class="text-muted"><strong>concierge@havenluxury.com</strong><br />+1 (212) 555-0199</p>
+          </div>
+          <form class="glass reveal" id="form-contact" style="padding: 1.5rem">
+            <div class="field">
+              <label for="cname">Name</label>
+              <input id="cname" name="name" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="cemail">Email</label>
+              <input id="cemail" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="cmsg">Message</label>
+              <textarea id="cmsg" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Request introduction</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom: 0.75rem">
+            <span class="logo-mark"></span>
+            <span>HAVEN</span>
+          </div>
+          <p>Luxury real estate · Lifestyle concierge · Apex Food culinary alliance.</p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <p><a href="#properties">Properties</a><br /><a href="#lifestyle">Lifestyle</a><br /><a href="apex-food.html" target="_blank">Apex Food</a></p>
+        </div>
+        <div>
+          <strong>Members</strong>
+          <p><a href="dashboard.html" target="_blank">Lounge</a><br />
+            <a href="admin.html" target="_blank">House admin</a></p>
+        </div>
+        <div>
+          <strong>Legal</strong>
+          <p class="text-muted">Private listings NDA required.<br />© <span id="y"></span> HAVEN Luxury Real Estate.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating actions -->
+    <a href="apex-food.html" target="_blank" class="fab-apex" id="fab-apex" title="Apex Food — luxury dining" aria-label="Open Apex Food dining experience">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M4 10c2-4 6-6 8-8 2 2 6 4 8 8-1 6-4 10-8 12-4-2-7-6-8-12zm8-5l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"
+        />
+      </svg>
+    </a>
+    <a
+      class="fab-wa"
+      href="https://wa.me/2347077625513"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp chat"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M20.5 12.2c0 4.5-3.7 8.2-8.2 8.2-1.4 0-2.8-.4-4-1.1L3 21l1.8-5.1c-.8-1.2-1.3-2.7-1.3-4.2 0-4.5 3.7-8.2 8.2-8.2s8.3 3.7 8.3 8.3z"
+        />
+      </svg>
+    </a>
+    <div class="fab-book">
+      <button type="button" class="btn btn-primary" id="primary-el" data-open-booking>Book stay</button>
+    </div>
+
+    <!-- Auth modal -->
+    <div class="modal-backdrop" id="auth-backdrop"></div>
+    <div class="modal glass" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button type="button" class="modal-close" id="auth-close" aria-label="Close">×</button>
+      <h3 class="font-display" id="auth-title">Welcome to HAVEN</h3>
+      <div class="btn-row" style="margin-bottom: 1rem">
+        <button type="button" class="btn btn-ghost" data-tab="login">Sign in</button>
+        <button type="button" class="btn btn-ghost" data-tab="register">Create account</button>
+      </div>
+      <form id="form-login" class="auth-panel">
+        <div class="field">
+          <label for="lemail">Email</label>
+          <input id="lemail" type="email" autocomplete="username" required />
+        </div>
+        <div class="field">
+          <label for="lpass">Password</label>
+          <input id="lpass" type="password" autocomplete="current-password" required />
+        </div>
+        <label class="text-muted" style="display: flex; gap: 0.5rem; align-items: center; font-size: 0.85rem">
+          <input type="checkbox" id="lremember" /> Remember me
+        </label>
+        <a href="login.html" target="_blank">
+          <button type="submit" class="btn btn-primary mt-1" style="width: 100%">Sign in</button>
+        </a>
+        <button type="button" class="btn btn-ghost mt-1" style="width: 100%" id="btn-forgot">Forgot password</button>
+      </form>
+      <form id="form-register" class="auth-panel" hidden>
+        <div class="field">
+          <label for="rname">Full name</label>
+          <input id="rname" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="remail">Email</label>
+          <input id="remail" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="rpass">Password</label>
+          <input id="rpass" type="password" autocomplete="new-password" required minlength="8" />
+        </div>
+        <p class="text-muted" style="font-size: 0.8rem">You must register before access is granted to bookings and reviews.</p>
+        <button type="submit" class="btn btn-primary mt-1" style="width: 100%">Create account</button>
+      </form>
+    </div>
+
+    <!-- Property booking modal -->
+    <div class="modal-backdrop" id="booking-backdrop"></div>
+    <div class="modal glass" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+      <button type="button" class="modal-close" id="booking-close" aria-label="Close">×</button>
+      <h3 class="font-display" id="booking-title">Reserve your stay</h3>
+      <p class="text-muted" id="booking-property-label"></p>
+      <p class="text-muted" id="booking-availability" style="font-size: 0.85rem"></p>
+      <form id="form-property-booking">
+        <input type="hidden" id="bproperty" name="propertyId" />
+        <div class="field">
+          <label for="bguests">Guests</label>
+          <select id="bguests" required>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>6</option>
+            <option>8</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bdate">Date</label>
+          <input id="bdate" type="date" required />
+        </div>
+        <div class="field">
+          <label for="btime">Arrival time</label>
+          <input id="btime" type="time" required />
+        </div>
+        <div class="field">
+          <label for="bnotes">Notes</label>
+          <textarea id="bnotes" rows="2" placeholder="Occasion, staff preferences…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%">Confirm request</button>
+        
+        <button type="button" class="btn btn-ghost mt-1" style="width: 100%" id="btn-deposit">Secure deposit (Stripe)</button>
+      </form>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="module" src="js/index.js"></script>
+  </body>
+</html>
+
+
+
+

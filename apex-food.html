@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Apex Food — French and New American fine dining. Michelin-inspired experience in a cinematic New York setting."
+    />
+    <title>Apex Food — Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/apex-food.css" />
+  </head>
+  <body>
+    <header class="site-header scrolled" id="apex-header">
+      <div class="inner">
+        <a href="apex-food.html" class="logo">
+          <span class="logo-mark" style="border-radius: 50%">A</span>
+          <span>Apex Food</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Apex">
+          <a href="#apex-hero">Home</a>
+          <a href="#apex-about">About</a>
+          <a href="#apex-menu">Menu</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="#apex-reviews">Reviews</a>
+          <a href="index.html#contact">HAVEN </a>
+          <a href="cal.html">Calculator</a>
+          <a
+            href="https://wa.me/2347077625513"
+            class="whatsapp-float"
+            target="_blank"
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+              alt="WhatsApp"
+              width="25px"
+          /></a>
+        </nav>
+        <div class="header-actions">
+          <a href="admin.html">
+            <button
+              type="button"
+              class="icon-btn"
+              id="apex-btn-dash"
+              title="Guest lounge"
+              aria-label="Guest lounge"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <circle cx="12" cy="8" r="3.5" />
+                <path d="M5 20c1.5-3 4-4.5 7-4.5s5.5 1.5 7 4.5" />
+              </svg>
+            </button>
+          </a>
+       <a href="login.html">
+           <button
+            type="button"
+            class="btn btn-primary"
+            id="apex-btn-auth"
+            style="padding: 0.55rem 1rem; font-size: 0.72rem" >
+            Sign In
+          </button>
+       </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="apex-hero" id="apex-hero">
+        <div class="hero-bg">
+          <img
+            src="https://images.unsplash.com/photo-1550961391-cd6c9b66e8c2?auto=format&fit=crop&w=2000&q=80"
+            alt="Cinematic fine dining interior"
+            loading="eager"
+            width="2000"
+            height="1333"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="section-kicker reveal visible">
+            New York Spirit · European Soul
+          </p>
+          <h1 class="hero-title font-display text-gold-gradient reveal visible">
+            Apex Food
+          </h1>
+          <p
+            class="text-muted reveal visible"
+            style="max-width: 560px; font-size: 1.05rem"
+          >
+            French and New American dining reimagined in a luxurious modern
+            setting.
+          </p>
+          <div class="btn-row reveal visible mt-1">
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="btn-reserve-table"
+            >
+              Reserve a Table
+            </button>
+            <a class="btn btn-ghost" href="#apex-menu">Explore Menu</a>
+            <button type="button" class="btn btn-ghost" data-open-auth>
+              Private Dining
+            </button>
+          </div>
+          <div
+            class="flex-between reveal visible mt-2"
+            style="flex-wrap: wrap; gap: 1rem"
+          >
+            <span class="michelin-badge"
+              >Michelin-inspired Dining Experience</span
+            >
+            <div class="glass glass-subtle" style="padding: 0.75rem 1.1rem">
+              <div
+                class="stars-row star-pop"
+                id="hero-stars"
+                aria-label="4.6 of 5"
+              >
+                <span class="glow-star">★</span><span class="glow-star">★</span
+                ><span class="glow-star">★</span><span class="glow-star">★</span
+                ><span>★</span>
+              </div>
+              <p style="margin: 0.35rem 0 0">
+                <strong>4.6</strong> / 5 ·
+                <span class="counter" id="review-counter">0</span> Reviews
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="apex-about">
+        <div class="container contact-split">
+          <div class="reveal">
+            <p class="section-kicker">The Room</p>
+            <h2 class="section-title font-display">Artistry on every plate</h2>
+            <p class="text-muted">
+              Apex Food celebrates French technique and New American imagination
+              — composed in an upscale, modern room washed in champagne light,
+              with garden and courtyard views that soften the city beyond.
+            </p>
+            <p class="text-muted">
+              Inspired by the rhythm of Manhattan’s finest dining rooms, we
+              welcome couples seeking romance, families celebrating milestones,
+              and business guests who expect flawless choreography. Our cellar
+              and bar programs deliver premium wine journeys and sculptural
+              cocktails.
+            </p>
+            <p class="text-muted">
+              Chef-crafted menus evolve with the seasons — tasting flights,
+              caviar moments, and midnight indulgences.
+            </p>
+          </div>
+          <div
+            class="glass reveal"
+            style="padding: 0; overflow: hidden"
+            data-tilt
+          >
+            <img
+              src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80"
+              alt="Chef plating dish"
+              loading="lazy"
+              width="1000"
+              height="1200"
+              style="width: 100%; height: min(480px, 70vh); object-fit: cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="apex-menu">
+        <div class="container">
+          <p class="section-kicker reveal">Menu</p>
+          <h2 class="section-title font-display reveal">
+            Seasonal composition
+          </h2>
+          <div
+            class="menu-tabs reveal"
+            role="tablist"
+            aria-label="Menu categories"
+          >
+            <button
+              type="button"
+              class="active"
+              data-cat="signature"
+              role="tab"
+              aria-selected="true"
+            >
+              Signature
+            </button>
+            <button
+              type="button"
+              data-cat="tasting"
+              role="tab"
+              aria-selected="false"
+            >
+              Tasting
+            </button>
+            <button
+              type="button"
+              data-cat="desserts"
+              role="tab"
+              aria-selected="false"
+            >
+              Desserts
+            </button>
+            <button
+              type="button"
+              data-cat="drinks"
+              role="tab"
+              aria-selected="false"
+            >
+              Cocktails &amp; Wine
+            </button>
+            <button
+              type="button"
+              data-cat="seasonal"
+              role="tab"
+              aria-selected="false"
+            >
+              Seasonal
+            </button>
+          </div>
+
+          <div class="menu-panel" data-panel="signature">
+            <div class="h-scroll">
+              <article
+                class="glass menu-card reveal"
+                data-dish="cavatelli"
+                data-name="Black Truffle Cavatelli"
+                data-tilt
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80"
+                  alt="Pasta dish"
+                  loading="lazy"
+                  style="
+                    position: absolute;
+                    inset: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    opacity: 0.35;
+                  "
+                  width="800"
+                  height="600"
+                />
+                <div style="position: relative; z-index: 1">
+                  <h4 class="font-display">Black Truffle Cavatelli</h4>
+                  <p class="item-price">$48</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+              <article
+                class="glass menu-card reveal"
+                data-dish="tartare"
+                data-name="Steak Tartare"
+                data-tilt
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+                  alt="Steak tartare"
+                  loading="lazy"
+                  style="
+                    position: absolute;
+                    inset: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    opacity: 0.35;
+                  "
+                  width="800"
+                  height="600"
+                />
+                <div style="position: relative; z-index: 1">
+                  <h4 class="font-display">Steak Tartare</h4>
+                  <p class="item-price">$42</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+              <article
+                class="glass menu-card reveal"
+                data-dish="fluke"
+                data-name="Ginger Cured Fluke"
+                data-tilt
+              >
+                <div style="position: relative; z-index: 1">
+                  <h4 class="font-display">Ginger Cured Fluke</h4>
+                  <p class="item-price">$38</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+              <article
+                class="glass menu-card reveal"
+                data-dish="tarte"
+                data-name="Tarte Flambée"
+                data-tilt
+              >
+                <div style="position: relative; z-index: 1">
+                  <h4 class="font-display">Tarte Flambée</h4>
+                  <p class="item-price">$34</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" data-panel="tasting" hidden>
+            <div class="h-scroll">
+              <article
+                class="glass menu-card reveal"
+                data-dish="caviar"
+                data-name="Caviar Selection"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Caviar Selection</h4>
+                  <p class="item-price">Market</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+              <article
+                class="glass menu-card reveal"
+                data-dish="oysters"
+                data-name="Stand Creek Oysters"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Stand Creek Oysters</h4>
+                  <p class="item-price">Kumquat Mignonette · $36</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" data-panel="desserts" hidden>
+            <div class="h-scroll">
+              <article
+                class="glass menu-card reveal"
+                data-dish="pineapple"
+                data-name="Pineapple Cake"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Pineapple Cake</h4>
+                  <p class="item-price">$18</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+              <article
+                class="glass menu-card reveal"
+                data-dish="mochi"
+                data-name="Mochi"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Mochi</h4>
+                  <p class="item-price">$14</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+              <article
+                class="glass menu-card reveal"
+                data-dish="croissant"
+                data-name="Croissant"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Croissant</h4>
+                  <p class="item-price">$12</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" data-panel="drinks" hidden>
+            <div class="h-scroll">
+              <article
+                class="glass menu-card reveal"
+                data-dish="champagne"
+                data-name="Champagne"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Champagne</h4>
+                  <p class="item-price">By the glass from $24</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" data-panel="seasonal" hidden>
+            <div class="h-scroll">
+              <article
+                class="glass menu-card reveal"
+                data-dish="bread"
+                data-name="Warm Bread Roll with Butter"
+                data-tilt
+              >
+                <div>
+                  <h4 class="font-display">Warm Bread Roll with Butter</h4>
+                  <p class="item-price">Complimentary</p>
+                  <button
+                    type="button"
+                    class="btn btn-ghost"
+                    style="
+                      margin-top: 0.75rem;
+                      padding: 0.4rem 0.9rem;
+                      font-size: 0.65rem;
+                    "
+                    data-fav-dish
+                  >
+                    Save favorite
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="mt-2 reveal flex-between" style="flex-wrap: wrap">
+            <button type="button" class="btn btn-primary" id="btn-order-food">
+              Order for pickup
+            </button>
+            <p class="text-muted" style="margin: 0">
+              Members save tasting sequences to their lounge profile.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="apex-reviews"
+        style="
+          background: linear-gradient(
+            180deg,
+            transparent,
+            rgba(255, 255, 255, 0.02)
+          );
+        "
+      >
+        <div class="container">
+          <div class="flex-between reveal" style="flex-wrap: wrap; gap: 1rem">
+            <div>
+              <p class="section-kicker">Social proof</p>
+              <h2 class="section-title font-display">Voices of the room</h2>
+            </div>
+            <div
+              class="glass glass-subtle"
+              style="padding: 0.85rem 1.25rem; text-align: right"
+            >
+              <div class="stars-row star-pop">
+                <span>★</span><span>★</span><span>★</span><span>★</span
+                ><span>★</span>
+              </div>
+              <p style="margin: 0.35rem 0 0">
+                <strong>4.9</strong> / 5 ·
+                <span class="text-muted">500+ reviews</span>
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="carousel mt-2 reveal"
+            style="
+              mask-image: linear-gradient(
+                90deg,
+                transparent,
+                #000 6%,
+                #000 94%,
+                transparent
+              );
+            "
+          >
+            <div class="carousel-track" id="apex-carousel">
+              <!-- duplicated in JS for width -->
+            </div>
+          </div>
+
+          <h3 class="font-display mt-2 reveal">Featured guests</h3>
+          <div class="swipe-carousel mt-1 reveal" id="featured-reviews">
+            <article class="glass review-card">
+              <img
+                src="https://i.pravatar.cc/120?img=12"
+                alt=""
+                width="48"
+                height="48"
+                style="border-radius: 50%; margin-bottom: 0.5rem"
+              />
+              <div class="stars-row">★★★★★</div>
+              <p><strong>JaySan Avante</strong></p>
+              <p class="text-muted">
+                “The magnificent Michelin-starred atmosphere and world-class
+                cuisine made the experience unforgettable.”
+              </p>
+              <span class="badge-verified">Verified Guest</span>
+            </article>
+            <article class="glass review-card">
+              <img
+                src="https://i.pravatar.cc/120?img=5"
+                alt=""
+                width="48"
+                height="48"
+                style="border-radius: 50%; margin-bottom: 0.5rem"
+              />
+              <div class="stars-row">★★★★★</div>
+              <p><strong>Lynn Jackson</strong></p>
+              <p class="text-muted">
+                “The upscale atmosphere mixed with exceptional flavors created
+                one of the best dining experiences in New York.”
+              </p>
+              <span class="badge-verified">Verified Guest</span>
+            </article>
+            <article class="glass review-card">
+              <img
+                src="https://i.pravatar.cc/120?img=9"
+                alt=""
+                width="48"
+                height="48"
+                style="border-radius: 50%; margin-bottom: 0.5rem"
+              />
+              <div class="stars-row">★★★★★</div>
+              <p><strong>Tess W</strong></p>
+              <p class="text-muted">
+                “The tasting menu was thoughtful, artistic, and incredibly
+                delicious.”
+              </p>
+              <span class="badge-verified">Verified Guest</span>
+            </article>
+          </div>
+
+          <div
+            class="glass glass-subtle mt-2 reveal"
+            id="apex-review-form-wrap"
+            hidden
+          >
+            <h3 class="font-display" style="margin-top: 0">
+              Leave a verified review
+            </h3>
+            <form id="form-apex-review">
+              <div class="field">
+                <label for="arating">Rating</label>
+                <select id="arating" required>
+                  <option value="5">5</option>
+                  <option value="4">4</option>
+                  <option value="3">3</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="atext">Review</label>
+                <textarea id="atext" rows="3" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+          <p class="text-muted mt-1 reveal" id="apex-review-hint">
+            Sign in to submit a review.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom: 0.75rem">
+            <span class="logo-mark" style="border-radius: 50%">A</span>
+            <span>Apex Food</span>
+          </div>
+          <p>
+            Curated by HAVEN Luxury Real Estate — culinary chapter of the
+            private lifestyle ecosystem.
+          </p>
+        </div>
+        <div>
+          <strong>Visit</strong>
+          <p class="text-muted">
+            Hudson Yards inspired · Reservations essential.
+          </p>
+        </div>
+        <div>
+          <strong>Return</strong>
+          <p>
+            <a href="index.html">HAVEN Real Estate</a><br /><a
+              href="dashboard.html"
+              >Member lounge</a
+            >
+          </p>
+        </div>
+        <div>
+          <strong>Concierge</strong>
+          <p class="text-muted">© <span id="ay"></span> Apex Food</p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="fab-wa"
+      href="https://wa.me/2347077625513"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+      style="bottom: calc(5.5rem + env(safe-area-inset-bottom))"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M20.5 12.2c0 4.5-3.7 8.2-8.2 8.2-1.4 0-2.8-.4-4-1.1L3 21l1.8-5.1c-.8-1.2-1.3-2.7-1.3-4.2 0-4.5 3.7-8.2 8.2-8.2s8.3 3.7 8.3 8.3z"
+        />
+      </svg>
+    </a>
+    <div class="fab-book">
+      <button type="button" class="btn btn-primary" id="fab-apex-reserve">
+        Reserve
+      </button>
+    </div>
+
+    <!-- Auth modal (shared pattern) -->
+    <div class="modal-backdrop" id="a-auth-back"></div>
+    <div class="modal glass" id="a-auth-modal" role="dialog" aria-modal="true">
+      <button
+        type="button"
+        class="modal-close"
+        id="a-auth-close"
+        aria-label="Close"
+      >
+        ×
+      </button>
+      <h3 class="font-display" id="a-auth-title">Apex Food</h3>
+      <div class="btn-row" style="margin-bottom: 1rem">
+        <button type="button" class="btn btn-ghost" data-a-tab="login">
+          Sign in
+        </button>
+        <button type="button" class="btn btn-ghost" data-a-tab="register">
+          Register
+        </button>
+      </div>
+      <form id="a-form-login">
+        <div class="field">
+          <label for="a-lemail">Email</label>
+          <input id="a-lemail" type="email" autocomplete="username" required />
+        </div>
+        <div class="field">
+          <label for="a-lpass">Password</label>
+          <input
+            id="a-lpass"
+            type="password"
+            autocomplete="current-password"
+            required
+          />
+        </div>
+        <label
+          class="text-muted"
+          style="
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            font-size: 0.85rem;
+          "
+        >
+          <input type="checkbox" id="a-lremember" /> Remember me
+        </label>
+        <button type="submit" class="btn btn-primary mt-1" style="width: 100%">
+          Sign in
+        </button>
+      </form>
+      <form id="a-form-register" hidden>
+        <div class="field">
+          <label for="a-rname">Name</label>
+          <input id="a-rname" required />
+        </div>
+        <div class="field">
+          <label for="a-remail">Email</label>
+          <input id="a-remail" type="email" required />
+        </div>
+        <div class="field">
+          <label for="a-rpass">Password</label>
+          <input id="a-rpass" type="password" minlength="8" required />
+        </div>
+        <button type="submit" class="btn btn-primary mt-1" style="width: 100%">
+          Create account
+        </button>
+      </form>
+    </div>
+
+    <!-- Reservation modal -->
+    <div class="modal-backdrop" id="a-res-back"></div>
+    <div class="modal glass" id="a-res-modal" role="dialog" aria-modal="true">
+      <button
+        type="button"
+        class="modal-close"
+        id="a-res-close"
+        aria-label="Close"
+      >
+        ×
+      </button>
+      <h3 class="font-display">Reserve your table</h3>
+      <form id="a-form-res">
+        <div class="field">
+          <label for="a-guests">Guests</label>
+          <select id="a-guests" required>
+            <option>2</option>
+            <option>4</option>
+            <option>6</option>
+            <option>8</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="a-date">Date</label>
+          <input id="a-date" type="date" required />
+        </div>
+        <div class="field">
+          <label for="a-time">Time</label>
+          <input id="a-time" type="time" required />
+        </div>
+        <div class="field">
+          <label for="a-notes">Occasion</label>
+          <textarea id="a-notes" rows="2"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%">
+          Request reservation
+        </button>
+      </form>
+    </div>
+
+    <div class="toast" id="a-toast" role="status"></div>
+
+    <script type="module" src="js/apex-app.js"></script>
+    <script type="module" src="js/admin-app.js"></script>
+    <script type="module" src="js/apex-app.js"></script>
+    <script type="module" src="js/firebase-init.js"></script>
+    <script type="module" src="js/auth-sevice.js"></script>
+    <script type="module" src="js/data-service.js"></script>
+    <script type="module" src="js/email-service.js"></script>
+    <script type="module" src="js/luxury-3d.js"></script>
+  </body>
+</html>

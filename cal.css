@@ -1,0 +1,252 @@
+/* *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+      overflow:hidden;
+    }
+
+    .calculator{
+      width:400px;
+      padding:25px;
+      border-radius:30px;
+      backdrop-filter:blur(18px);
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.1);
+      box-shadow:
+        0 10px 40px rgba(0,0,0,0.5),
+        inset 0 0 10px rgba(255,255,255,0.05);
+    }
+
+    .display{
+      width:100%;
+      height:90px;
+      border:none;
+      outline:none;
+      border-radius:20px;
+      margin-bottom:20px;
+      padding:20px;
+      font-size:2rem;
+      text-align:right;
+      color:#fff;
+      background:rgba(255,255,255,0.08);
+      box-shadow:inset 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    .buttons{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:15px;
+    }
+
+    button{
+      height:70px;
+      border:none;
+      border-radius:18px;
+      font-size:1.3rem;
+      cursor:pointer;
+      transition:0.2s ease;
+      color:#fff;
+      background:rgba(255,255,255,0.08);
+      box-shadow:
+        0 4px 10px rgba(0,0,0,0.3),
+        inset 0 0 5px rgba(255,255,255,0.05);
+    }
+
+    button:hover{
+      transform:translateY(-3px);
+      background:rgba(255,255,255,0.15);
+    }
+
+    button:active{
+      transform:scale(0.95);
+    }
+
+    .operator{
+      background:linear-gradient(135deg,#ff7b00,#ff9500);
+    }
+
+    .equal{
+      background:linear-gradient(135deg,#00c6ff,#0072ff);
+      grid-column:span 2;
+    }
+
+    .clear{
+      background:linear-gradient(135deg,#ff416c,#ff4b2b);
+    }
+
+    .zero{
+      grid-column:span 2;
+    }
+
+    .title{
+      text-align:center;
+      color:#fff;
+      margin-bottom:20px;
+      font-size:1.2rem;
+      font-weight:500;
+      letter-spacing:1px;
+    } */
+
+
+
+
+    /* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow: hidden;
+  background: linear-gradient(135deg, black, #4e07c2, #990000);
+/*   
+  background-image: url("/drive-download-20260514T145245Z-3-001/5afb2bf31488b5ec2e0a6c7ee8bdc043.jpg");
+  background-repeat: no-repeat;
+  background-size: cover; */
+}
+
+/* ===== CALCULATOR ===== */
+.calculator{
+  width:420px;        /* wider */
+  padding:18px;
+  border-radius:28px;
+  border: 2px solid blue;
+  background: blue;
+}
+
+/* ===== TITLE ===== */
+.title{
+  text-align:center;
+  color:#fff;
+  font-size:1rem;
+  margin-bottom:15px;
+  letter-spacing:2px;
+  font-weight:500;
+  text-transform:uppercase;
+}
+
+/* ===== DISPLAY ===== */
+.display{
+  width:100%;
+  height:75px;      /* smaller */
+  border:none;
+  outline:none;
+  border-radius:20px;
+  padding:15px 20px;
+  margin-bottom:18px;
+  background:rgba(255,255,255,0.06);
+  color:#fff;
+  font-size:2rem;
+  text-align:right;
+  box-shadow:
+    inset 0 4px 12px rgba(0,0,0,0.35),
+    0 2px 10px rgba(255,255,255,0.03);
+}
+
+/* ===== BUTTON GRID ===== */
+.buttons{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+
+/* ===== BUTTONS ===== */
+button{
+  height:58px;      /* smaller */
+  border:none;
+  border-radius:18px;
+  cursor:pointer;
+  font-size:1.15rem;
+  font-weight:500;
+  color:#fff;
+  transition:0.25s ease;
+  background:rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.25),
+    inset 0 1px 2px rgba(255,255,255,0.08);
+}
+
+/* ===== HOVER EFFECT ===== */
+button:hover{
+  transform:translateY(-3px) scale(1.03);
+  background:rgba(255,255,255,0.16);
+}
+
+/* ===== CLICK EFFECT ===== */
+button:active{
+  transform:scale(0.94);
+}
+
+/* ===== OPERATORS ===== */
+.operator{
+  background:linear-gradient(135deg,#7c3aed,#9333ea);
+}
+
+/* ===== EQUAL BUTTON ===== */
+.equal{
+  grid-column:span 2;
+  background:linear-gradient(135deg,#06b6d4,#2563eb);
+}
+
+/* ===== CLEAR BUTTON ===== */
+.clear{
+  background:linear-gradient(135deg,#ff416c,#ff4b2b);
+}
+
+/* ===== ZERO BUTTON ===== */
+.zero{
+  grid-column:span 2;
+}
+
+/* ===== GLOW EFFECT ===== */
+.calculator::before{
+  content:"";
+  position:absolute;
+  inset:-2px;
+  border-radius:30px;
+  background:linear-gradient(
+    135deg,
+    rgba(255,255,255,0.25),
+    rgba(255,255,255,0)
+  );
+  z-index:-1;
+  filter:blur(20px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:500px){
+
+  .calculator{
+    width:95%;
+    padding:15px;
+  }
+
+  button{
+    height:54px;
+    font-size:1rem;
+  }
+
+  .display{
+    height:70px;
+    font-size:1.6rem;
+  }
+}

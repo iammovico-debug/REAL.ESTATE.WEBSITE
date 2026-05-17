@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/login.css" />
+    <title>Login||Real-Estate</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-box login">
+        <form action="">
+          <h1>Login</h1>
+
+          <div class="input-box">
+            <input
+              type="text"
+              id="loginUsername"
+              placeholder="Username"
+              required
+            />
+            <i class="bx bx-user"></i>
+          </div>
+
+          <div class="input-box">
+            <input
+              type="password"
+              id="loginPassword"
+              placeholder="Password"
+              required
+            />
+            <i class="bx bx-lock"></i>
+          </div>
+
+          <div class="forgot-link">
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn" onclick="loginUser()">Login</button>
+          <p>or login with social platforms</p>
+          <div class="social-icons">
+            <a href="https://github.com" target="_blank"
+              ><i class="fa-brands fa-google"></i
+            ></a>
+            <a href="https://twitter.com" target="_blank"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="https://github.com" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="https://linkedin.com" target="_blank"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </div>
+        </form>
+      </div>
+
+      <div class="form-box register">
+        <form action="">
+          <h1>Registration</h1>
+
+          <div class="input-box">
+            <input
+              type="text"
+              id="registerUsername"
+              placeholder="username"
+              required
+            />
+            <i class="bx bx-user"></i>
+          </div>
+
+          <div class="input-box">
+            <input
+              type="email"
+              id="registerPassword"
+              placeholder="email"
+              required
+            />
+            <i class="bx bx-envelope"></i>
+          </div>
+
+          <div class="input-box">
+            <input type="password" placeholder="password" required />
+            <i class="bx bx-lock"></i>
+          </div>
+
+          <button type="submit" class="btn" onclick="registerUser()">
+            Register
+          </button>
+          <p>or register with social platforms</p>
+
+          <div class="social-icons">
+            <a href="https://google.com" target="_blank"
+              ><i class="fa-brands fa-google"></i
+            ></a>
+            <a href="https://twitter.com" target="_blank"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="https://github.com" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="https://linkedin.com" target="_blank"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </div>
+        </form>
+      </div>
+
+      <div class="toggle-box">
+        <div class="toggle-panel toggle-left">
+          <h1>Hello Welcome!</h1>
+          <p>Don't have an account?</p>
+          <button class="btn register-btn" onclick="registerUser()">
+            Register
+          </button>
+        </div>
+
+        <div class="toggle-panel toggle-right">
+          <h1>Welcome Back!</h1>
+          <p>Already have an account?</p>
+          <button class="btn login-btn" onclick="loginUser()">Login</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/login.js"></script>
+  </body>
+</html>
+
+<script></script>
